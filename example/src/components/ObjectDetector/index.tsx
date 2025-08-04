@@ -20,7 +20,7 @@ const ObjectDetector: React.FC<Props> = ({ device }) => {
   const [objects, setObjects] = useState<DetectedObject[]>([]);
 
   const frameProcessorConfig: FrameProcessorConfig = {
-    modelFile: 'model.tflite',
+    modelFile: 'best.tflite',
     scoreThreshold: 0.4,
     maxResults: 1,
     numThreads: 4,
